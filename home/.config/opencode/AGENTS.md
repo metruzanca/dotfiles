@@ -5,8 +5,6 @@ These rules apply to every OpenCode session on this machine.
 ## Herdr sessions
 
 - At the start of a session, check whether `HERDR_ENV=1`.
-- When running inside Herdr, load and follow the `herdr` skill before using
-  Herdr commands or controlling panes, tabs, workspaces, or other agents.
 - Prefer `--current`, an explicit ID, or a unique agent name. Do not infer
   Herdr IDs from sidebar order.
 - Use `--no-focus` for background work unless the user asks to change focus.
