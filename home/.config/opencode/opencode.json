@@ -20,20 +20,6 @@
         ],
         "disabled": false
       },
-      "figma": {
-        "type": "remote",
-        "url": "https://mcp.figma.com/mcp",
-        "disabled": true
-      },
-      "mcp-debugger": {
-        "type": "local",
-        "command": [
-          "npx",
-          "-y",
-          "github:metruzanca/mcp-debugger"
-        ],
-        "disabled": false
-      },
       "railway": {
         "type": "local",
         "command": [
