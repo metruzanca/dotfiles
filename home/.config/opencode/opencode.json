@@ -3,39 +3,46 @@
   "instructions": [
     "~/.config/opencode/AGENTS.md"
   ],
-  "mcp": {
-    "agent-browser": {
-      "command": [
-        "agent-browser",
-        "mcp"
-      ],
-      "enabled": true,
-      "type": "local"
-    },
-    "figma": {
-      "enabled": false,
-      "type": "remote",
-      "url": "https://mcp.figma.com/mcp"
-    },
-    "mcp-debugger": {
-      "command": [
-        "npx",
-        "-y",
-        "github:metruzanca/mcp-debugger"
-      ],
-      "enabled": true,
-      "type": "local"
-    },
-    "railway": {
-      "command": [
-        "railway",
-        "mcp",
-        "proxy"
-      ],
-      "enabled": true,
-      "type": "local"
+  "permissions": [
+    {
+      "action": "*",
+      "resource": "*",
+      "effect": "allow"
     }
-  },
-  "permission": "allow",
-  "theme": "system"
+  ],
+  "mcp": {
+    "servers": {
+      "agent-browser": {
+        "type": "local",
+        "command": [
+          "agent-browser",
+          "mcp"
+        ],
+        "disabled": false
+      },
+      "figma": {
+        "type": "remote",
+        "url": "https://mcp.figma.com/mcp",
+        "disabled": true
+      },
+      "mcp-debugger": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "github:metruzanca/mcp-debugger"
+        ],
+        "disabled": false
+      },
+      "railway": {
+        "type": "local",
+        "command": [
+          "railway",
+          "mcp",
+          "proxy"
+        ],
+        "disabled": false
+      }
+    }
+  }
 }
