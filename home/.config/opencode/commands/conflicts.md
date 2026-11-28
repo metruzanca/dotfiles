@@ -1,6 +1,6 @@
 ---
 description: Fix git merge conflicts while preserving both current and incoming changes
-agent: code
+agent: build
 ---
 
 I need you to help fix git merge conflicts in this repository. Please:
