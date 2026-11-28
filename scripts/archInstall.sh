@@ -6,7 +6,6 @@ yay -S \
     starship \
     zoxide \
     evil-helix-bin \
-    zellij \
     pfetch \
     jq \
     tree \

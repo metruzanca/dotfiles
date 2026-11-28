@@ -7,7 +7,6 @@ if command -v yay >/dev/null 2>&1; then
         starship \
         zoxide \
         evil-helix-bin \
-        zellij \
         pfetch \
         jq \
         tree \
