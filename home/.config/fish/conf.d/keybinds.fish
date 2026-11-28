@@ -12,3 +12,7 @@ bind \co 'eval "$EDITOR ."'
 # Enables fish+alacritty ctrl+left/right to jump words
 bind \e\[1\;5C forward-word
 bind \e\[1\;5D backward-word
+
+# Ctrl+Z no longer suspends the foreground job. This is the tty line discipline,
+# not a fish binding, so clear the special char instead. Inherited by children.
+status is-interactive; and stty susp undef 2>/dev/null
