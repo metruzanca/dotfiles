@@ -5,3 +5,5 @@ disable-model-invocation: true
 ---
 
 Call the Skill tool twice, for "grilling" and "domain-modeling".
+
+When grilling, ask each round through opencode's `question` tool instead of plain chat text, and do not use the `to-questionnaire` skill. Make one `question` call per round carrying the whole frontier. Give each question a short header (under 30 characters) and 2-4 plausible options, put the recommended answer in the question body, and let the free-text answer carry anything the options miss. Do not add an "other" or "type your own answer" option: opencode adds that escape hatch itself.
