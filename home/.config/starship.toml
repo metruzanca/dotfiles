@@ -3,7 +3,7 @@
 
 add_newline = false
 command_timeout = 1000
-format = "$time$custom$all"
+format = "$time$all"
 
 [line_break]
 disabled = false
@@ -145,7 +145,8 @@ description = "currently worn mask"
 
 [custom.opencode_peak]
 # Show the current OpenCode DeepSeek pricing window and time left in it.
+# The script colors the output: green off-peak, yellow peak.
 command = 'sh $HOME/.config/starship/opencode-peak.sh'
 when = true
-format = '[$output](bold yellow) '
+format = '$output '
 description = "OpenCode DeepSeek peak/off-peak window"

@@ -55,7 +55,7 @@ else
 fi
 
 if [ "$peak" -eq 1 ]; then
-    printf 'peak %s\n' "$left"
+    printf '\033[1;33mpeak %s\033[0m\n' "$left"
 else
-    printf 'offpeak %s\n' "$left"
+    printf '\033[1;32moffpeak %s\033[0m\n' "$left"
 fi
