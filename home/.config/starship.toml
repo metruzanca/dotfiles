@@ -3,7 +3,7 @@
 
 add_newline = false
 command_timeout = 1000
-format = "$time$all"
+format = "$time$custom$all"
 
 [line_break]
 disabled = false
@@ -142,3 +142,10 @@ command = 'printf %s "$MASK_NAME"'
 when = 'test -n "$MASK_NAME"'
 format = '[🎭 $output](bold purple) '
 description = "currently worn mask"
+
+[custom.opencode_peak]
+# Show the current OpenCode DeepSeek pricing window and time left in it.
+command = 'sh $HOME/.config/starship/opencode-peak.sh'
+when = true
+format = '[$output](bold yellow) '
+description = "OpenCode DeepSeek peak/off-peak window"
